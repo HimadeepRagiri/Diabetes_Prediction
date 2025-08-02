@@ -16,7 +16,7 @@ This repository contains code for predicting diabetes using the Support Vector M
 
 ## Steps to Run
 
-1. Clone this repository: https://github.com/HimadeepRagiri/ML-and-DL-Projects.git
+1. Clone this repository: https://github.com/HimadeepRagiri/Diabetes_Prediction.git
 2. Install required libraries:
 3. Run the script: `Diabetes_Prediction.ipynb`
 
